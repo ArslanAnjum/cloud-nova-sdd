@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "duckdb>=2.0.1",
+    "microsoft-copilot-sdk>=2.0.12",
     "pandas>=3.1.2",
     "python-dotenv>=1.2.4",
 ]

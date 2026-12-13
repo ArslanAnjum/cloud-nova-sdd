@@ -1,2 +1,5 @@
+from .query import run_application
+
+
 def main() -> None:
-    print("Hello from cloud-nova-sdd!")
+    raise SystemExit(run_application())

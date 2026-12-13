@@ -1,3 +1,7 @@
 .env
 .env.*
 !.env.example
+/data/cleansed_invoices.csv
+/data/rejected_invoices.csv
+__pycache__/
+*.py[cod]
